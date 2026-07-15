@@ -1,0 +1,1343 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Mamma Mia Ristorante à Saint-Raphaël : cuisine italienne traditionnelle, pâtes fraîches, charcuteries, spécialités maison et desserts."
+    >
+
+    <title>Mamma Mia | Ristorante italien à Saint-Raphaël</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Polices -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Italiana&family=Manrope:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Icônes -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    >
+</head>
+
+<body>
+
+<div class="page-noise"></div>
+<div class="cursor-glow"></div>
+
+<!-- Notification -->
+
+<div class="toast" id="toast">
+    <i class="fa-solid fa-check"></i>
+    <span>Votre demande a bien été prise en compte.</span>
+</div>
+
+<!-- Navigation -->
+
+<header class="site-header">
+
+    <nav class="navbar">
+
+        <a href="#accueil" class="logo" aria-label="Accueil Mamma Mia">
+            <span class="logo-small">RISTORANTE</span>
+
+            <span class="logo-name">
+                Mamma <em>Mia</em>
+            </span>
+
+            <span class="logo-location">SAINT-RAPHAËL</span>
+        </a>
+
+        <button
+            class="menu-toggle"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+        >
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <ul class="nav-links">
+            <li><a href="#histoire">Notre histoire</a></li>
+            <li><a href="#carte">La carte</a></li>
+            <li><a href="#restaurant">Le restaurant</a></li>
+            <li><a href="#avis">Avis</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a
+            href="#reservation"
+            class="nav-reservation"
+        >
+            Réserver
+            <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+    </nav>
+
+</header>
+
+<main>
+
+    <!-- HERO -->
+
+    <section class="hero" id="accueil">
+
+        <div class="hero-background">
+            <img
+                src="images/salle1.jpg"
+                alt="Salle chaleureuse du restaurant Mamma Mia"
+            >
+        </div>
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-decoration hero-decoration-one"></div>
+        <div class="hero-decoration hero-decoration-two"></div>
+
+        <div class="hero-content">
+
+            <div class="hero-badge reveal">
+                <span></span>
+                L’ITALIE AU CŒUR DE SAINT-RAPHAËL
+            </div>
+
+            <p class="hero-kicker reveal">
+                Cucina italiana • Fatta in casa
+            </p>
+
+            <h1 class="reveal">
+                L’Italie se partage
+                <em>autour d’une table.</em>
+            </h1>
+
+            <p class="hero-description reveal">
+                Des pâtes fraîches, des produits italiens soigneusement
+                sélectionnés et une cuisine maison préparée avec passion
+                par le chef Ugo.
+            </p>
+
+            <div class="hero-actions reveal">
+
+                <a href="#reservation" class="button button-primary">
+                    Réserver une table
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+                <a href="#carte" class="button button-glass">
+                    Découvrir la carte
+                    <i class="fa-solid fa-utensils"></i>
+                </a>
+
+            </div>
+
+            <div class="hero-highlights reveal">
+
+                <article>
+                    <i class="fa-solid fa-kitchen-set"></i>
+
+                    <div>
+                        <strong>Fait maison</strong>
+                        <span>Cuisine traditionnelle</span>
+                    </div>
+                </article>
+
+                <article>
+                    <i class="fa-solid fa-wheat-awn-circle-exclamation"></i>
+
+                    <div>
+                        <strong>Pour tous</strong>
+                        <span>Options sans gluten</span>
+                    </div>
+                </article>
+
+                <article>
+                    <i class="fa-solid fa-leaf"></i>
+
+                    <div>
+                        <strong>Au choix</strong>
+                        <span>Options végétariennes</span>
+                    </div>
+                </article>
+
+            </div>
+
+        </div>
+
+        <div class="hero-side-card reveal">
+
+            <span class="side-card-number">01</span>
+
+            <p>
+                « Une cuisine sincère, généreuse et pleine de caractère. »
+            </p>
+
+            <div>
+                <span>Chef</span>
+                <strong>Ugo</strong>
+            </div>
+
+        </div>
+
+        <a href="#histoire" class="scroll-indicator">
+            <span>Découvrir</span>
+
+            <i class="fa-solid fa-arrow-down"></i>
+        </a>
+
+    </section>
+
+
+    <!-- BANDEAU -->
+
+    <section class="marquee-strip" aria-hidden="true">
+
+        <div class="marquee-track">
+
+            <span>Cucina fatta in casa</span>
+            <i></i>
+
+            <span>Pasta fresca</span>
+            <i></i>
+
+            <span>Prodotti italiani</span>
+            <i></i>
+
+            <span>Dolci artigianali</span>
+            <i></i>
+
+            <span>Cucina fatta in casa</span>
+            <i></i>
+
+            <span>Pasta fresca</span>
+            <i></i>
+
+            <span>Prodotti italiani</span>
+            <i></i>
+
+            <span>Dolci artigianali</span>
+            <i></i>
+
+        </div>
+
+    </section>
+
+
+    <!-- HISTOIRE -->
+
+    <section class="story section-space" id="histoire">
+
+        <div class="story-visual reveal">
+
+            <div class="story-image story-image-main">
+                <img
+                    src="images/salle2.jpg"
+                    alt="Intérieur du restaurant Mamma Mia"
+                >
+            </div>
+
+            <div class="story-stamp">
+                <span>CUCINA</span>
+                <strong>100 %</strong>
+                <span>ITALIANA</span>
+            </div>
+
+            <div class="story-caption">
+                <span>Bienvenue</span>
+                <strong>Chez Mamma Mia</strong>
+            </div>
+
+        </div>
+
+        <div class="story-content reveal">
+
+            <p class="section-label">
+                <span>01</span>
+                NOTRE HISTOIRE
+            </p>
+
+            <h2>
+                Une cuisine qui vous
+                <em>fait voyager en Italie.</em>
+            </h2>
+
+            <p class="story-lead">
+                Chez Mamma Mia, chaque repas est pensé comme un moment
+                de partage. Une cuisine italienne traditionnelle,
+                préparée maison avec des produits savoureux et généreux.
+            </p>
+
+            <p>
+                Le chef Ugo vous propose des pâtes fraîches, des sauces
+                maison, des spécialités de viande, des plateaux de
+                charcuteries et de fromages ainsi que des desserts
+                inspirés de ses souvenirs d’enfance.
+            </p>
+
+            <div class="story-values">
+
+                <article>
+                    <span>01</span>
+                    <h3>Des recettes maison</h3>
+                    <p>
+                        Des sauces, des plats et des desserts préparés
+                        avec attention.
+                    </p>
+                </article>
+
+                <article>
+                    <span>02</span>
+                    <h3>Des produits italiens</h3>
+                    <p>
+                        Charcuteries, fromages et vins sélectionnés
+                        pour leur caractère.
+                    </p>
+                </article>
+
+            </div>
+
+            <a href="#carte" class="text-link">
+                Explorer notre carte
+
+                <span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- IMMERSION -->
+
+    <section class="experience">
+
+        <div class="experience-image">
+            <img
+                src="images/charcuterie1.jpg"
+                alt="Sélection de charcuteries italiennes"
+            >
+        </div>
+
+        <div class="experience-overlay"></div>
+
+        <div class="experience-content reveal">
+
+            <p class="section-label light">
+                <span>02</span>
+                L’EXPÉRIENCE MAMMA MIA
+            </p>
+
+            <h2>
+                Des produits simples.
+                <em>Des saveurs inoubliables.</em>
+            </h2>
+
+            <p>
+                Charcuteries italiennes, fromages affinés, burratina,
+                pâtes fraîches et vins de caractère : tout est réuni
+                pour partager un véritable moment à l’italienne.
+            </p>
+
+            <div class="experience-numbers">
+
+                <article>
+                    <strong>6</strong>
+                    <span>formes de pâtes fraîches</span>
+                </article>
+
+                <article>
+                    <strong>16</strong>
+                    <span>sauces maison au choix</span>
+                </article>
+
+                <article>
+                    <strong>7</strong>
+                    <span>desserts italiens</span>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CARTE -->
+
+    <section class="menu-section section-space" id="carte">
+
+        <div class="menu-heading reveal">
+
+            <p class="section-label">
+                <span>03</span>
+                LA CARTE
+            </p>
+
+            <h2>
+                Choisissez selon
+                <em>vos envies.</em>
+            </h2>
+
+            <p>
+                Découvrez la carte de Mamma Mia : pâtes fraîches,
+                sauces maison, spécialités, viandes, dégustations
+                et desserts.
+            </p>
+
+        </div>
+
+        <div class="menu-tabs-wrapper reveal">
+
+            <div
+                class="menu-tabs"
+                role="tablist"
+                aria-label="Catégories du menu"
+            >
+
+                <button
+                    class="menu-tab active"
+                    data-category="pates"
+                    role="tab"
+                    aria-selected="true"
+                >
+                    <i class="fa-solid fa-bowl-food"></i>
+                    Pâtes
+                </button>
+
+                <button
+                    class="menu-tab"
+                    data-category="salades"
+                    role="tab"
+                    aria-selected="false"
+                >
+                    <i class="fa-solid fa-leaf"></i>
+                    Salades
+                </button>
+
+                <button
+                    class="menu-tab"
+                    data-category="specialites"
+                    role="tab"
+                    aria-selected="false"
+                >
+                    <i class="fa-solid fa-star"></i>
+                    Spécialités
+                </button>
+
+                <button
+                    class="menu-tab"
+                    data-category="viandes"
+                    role="tab"
+                    aria-selected="false"
+                >
+                    <i class="fa-solid fa-drumstick-bite"></i>
+                    Viandes
+                </button>
+
+                <button
+                    class="menu-tab"
+                    data-category="degustation"
+                    role="tab"
+                    aria-selected="false"
+                >
+                    <i class="fa-solid fa-cheese"></i>
+                    Dégustation
+                </button>
+
+                <button
+                    class="menu-tab"
+                    data-category="desserts"
+                    role="tab"
+                    aria-selected="false"
+                >
+                    <i class="fa-solid fa-cake-candles"></i>
+                    Desserts
+                </button>
+
+                <button
+                    class="menu-tab"
+                    data-category="enfants"
+                    role="tab"
+                    aria-selected="false"
+                >
+                    <i class="fa-solid fa-child-reaching"></i>
+                    Enfants
+                </button>
+
+                <button
+                    class="menu-tab"
+                    data-category="boissons"
+                    role="tab"
+                    aria-selected="false"
+                >
+                    <i class="fa-solid fa-mug-hot"></i>
+                    Boissons
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="menu-layout">
+
+            <aside class="menu-feature reveal">
+
+                <div class="menu-feature-image">
+                    <img
+                        src="images/spaghetti-alle-vongole.jpg"
+                        alt="Spaghetti alle vongole"
+                        id="menuFeatureImage"
+                    >
+                </div>
+
+                <div class="menu-feature-overlay"></div>
+
+                <div class="menu-feature-content">
+                    <span id="menuFeatureLabel">PASTA FRESCA</span>
+
+                    <h3 id="menuFeatureTitle">
+                        Des pâtes fraîches au choix
+                    </h3>
+
+                    <p id="menuFeatureText">
+                        Orecchiette, paccheri, gnocchi, spaghetti,
+                        tagliatelle ou trofie.
+                    </p>
+                </div>
+
+            </aside>
+
+            <div class="menu-content reveal">
+
+                <!-- Le contenu est généré par script.js -->
+
+                <div
+                    class="menu-panel active"
+                    id="menuPanel"
+                    role="tabpanel"
+                ></div>
+
+            </div>
+
+        </div>
+
+        <div class="menu-footer-note reveal">
+
+            <i class="fa-solid fa-circle-info"></i>
+
+            <p>
+                Prix nets — service compris. La liste des allergènes
+                est disponible auprès de l’équipe du restaurant.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PRODUITS -->
+
+    <section class="signature-section">
+
+        <div class="signature-grid">
+
+            <article class="signature-card signature-large reveal">
+
+                <img
+                    src="images/charcuterie2.jpg"
+                    alt="Plateau de charcuteries et fromages"
+                >
+
+                <div class="signature-overlay"></div>
+
+                <div class="signature-card-content">
+                    <span>À PARTAGER</span>
+
+                    <h3>
+                        Plateaux de dégustation
+                    </h3>
+
+                    <p>
+                        Charcuteries italiennes, fromages affinés,
+                        burratina et parmesan.
+                    </p>
+
+                    <button
+                        class="signature-link"
+                        data-menu-target="degustation"
+                    >
+                        Voir les dégustations
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+
+            </article>
+
+            <article class="signature-card reveal">
+
+                <img
+                    src="images/vin.jpg"
+                    alt="Sélection de vins italiens"
+                >
+
+                <div class="signature-overlay"></div>
+
+                <div class="signature-card-content">
+                    <span>LA CANTINA</span>
+
+                    <h3>
+                        Une sélection de vins italiens
+                    </h3>
+
+                    <p>
+                        Laissez-vous conseiller pour accompagner
+                        parfaitement votre repas.
+                    </p>
+                </div>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESTAURANT -->
+
+    <section class="restaurant-section section-space" id="restaurant">
+
+        <div class="restaurant-heading reveal">
+
+            <p class="section-label">
+                <span>04</span>
+                LE RESTAURANT
+            </p>
+
+            <h2>
+                Une adresse chaleureuse,
+                <em>comme à la maison.</em>
+            </h2>
+
+        </div>
+
+        <div class="restaurant-gallery">
+
+            <button
+                class="gallery-item gallery-item-tall reveal"
+                data-image="images/salle1.jpg"
+                data-caption="L’ambiance chaleureuse de Mamma Mia"
+            >
+                <img
+                    src="images/salle1.jpg"
+                    alt="Salle du restaurant Mamma Mia"
+                >
+
+                <span>
+                    Voir la photo
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+
+            <button
+                class="gallery-item reveal"
+                data-image="images/charcuterie1.jpg"
+                data-caption="Les produits italiens"
+            >
+                <img
+                    src="images/charcuterie1.jpg"
+                    alt="Charcuteries italiennes"
+                >
+
+                <span>
+                    Voir la photo
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+
+            <button
+                class="gallery-item reveal"
+                data-image="images/spaghetti-alle-vongole.jpg"
+                data-caption="Spaghetti alle vongole"
+            >
+                <img
+                    src="images/spaghetti-alle-vongole.jpg"
+                    alt="Spaghetti alle vongole"
+                >
+
+                <span>
+                    Voir la photo
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+
+            <button
+                class="gallery-item gallery-item-wide reveal"
+                data-image="images/salle2.jpg"
+                data-caption="Une salle conviviale à Saint-Raphaël"
+            >
+                <img
+                    src="images/salle2.jpg"
+                    alt="Intérieur convivial du restaurant"
+                >
+
+                <span>
+                    Voir la photo
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+
+            <button
+                class="gallery-item reveal"
+                data-image="images/charcuterie2.jpg"
+                data-caption="Plateau de dégustation"
+            >
+                <img
+                    src="images/charcuterie2.jpg"
+                    alt="Plateau de dégustation"
+                >
+
+                <span>
+                    Voir la photo
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+
+            <button
+                class="gallery-item reveal"
+                data-image="images/vin.jpg"
+                data-caption="La sélection de vins"
+            >
+                <img
+                    src="images/vin.jpg"
+                    alt="Vins du restaurant"
+                >
+
+                <span>
+                    Voir la photo
+                    <i class="fa-solid fa-expand"></i>
+                </span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- SERVICES -->
+
+    <section class="services-section">
+
+        <div class="services-inner">
+
+            <div class="services-heading reveal">
+
+                <p class="section-label light">
+                    <span>05</span>
+                    NOS SERVICES
+                </p>
+
+                <h2>
+                    Mamma Mia,
+                    <em>selon vos envies.</em>
+                </h2>
+
+            </div>
+
+            <div class="services-grid">
+
+                <article class="service-card reveal">
+                    <span>01</span>
+                    <i class="fa-solid fa-chair"></i>
+                    <h3>Terrasse</h3>
+                    <p>
+                        Profitez d’un repas convivial en extérieur.
+                    </p>
+                </article>
+
+                <article class="service-card reveal">
+                    <span>02</span>
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <h3>À emporter</h3>
+                    <p>
+                        Commandez vos plats et récupérez-les au restaurant.
+                    </p>
+                </article>
+
+                <article class="service-card reveal">
+                    <span>03</span>
+                    <i class="fa-solid fa-champagne-glasses"></i>
+                    <h3>Événements privés</h3>
+                    <p>
+                        Organisez vos repas, réceptions et moments privés.
+                    </p>
+                </article>
+
+                <article class="service-card reveal">
+                    <span>04</span>
+                    <i class="fa-solid fa-paw"></i>
+                    <h3>Animaux acceptés</h3>
+                    <p>
+                        Vos compagnons sont également les bienvenus.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- AVIS -->
+
+    <section class="reviews-section section-space" id="avis">
+
+        <div class="reviews-heading reveal">
+
+            <div>
+                <p class="section-label">
+                    <span>06</span>
+                    VOS AVIS
+                </p>
+
+                <h2>
+                    Ils sont venus.
+                    <em>Ils ont adoré.</em>
+                </h2>
+            </div>
+
+            <div class="review-score">
+                <strong>5,0</strong>
+
+                <div>
+                    <span>★★★★★</span>
+                    <p>Avis récents</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="reviews-track-wrapper">
+
+            <div class="reviews-track">
+
+                <article class="review-card reveal">
+
+                    <div class="review-card-top">
+                        <span>JT</span>
+
+                        <div>
+                            <strong>Justine T.</strong>
+                            <small>Cliente du restaurant</small>
+                        </div>
+
+                        <i class="fa-solid fa-quote-right"></i>
+                    </div>
+
+                    <div class="stars">★★★★★</div>
+
+                    <blockquote>
+                        « Des pâtes fraîches excellentes, de bons produits
+                        et une ambiance très sympathique. Comme en Italie ! »
+                    </blockquote>
+
+                </article>
+
+                <article class="review-card featured reveal">
+
+                    <div class="review-card-top">
+                        <span>AM</span>
+
+                        <div>
+                            <strong>Alexis M.</strong>
+                            <small>Client du restaurant</small>
+                        </div>
+
+                        <i class="fa-solid fa-quote-right"></i>
+                    </div>
+
+                    <div class="stars">★★★★★</div>
+
+                    <blockquote>
+                        « Menu midi pâtes très bien, avec du goût et un vrai
+                        savoir-faire maison. Nous reviendrons, c’est certain. »
+                    </blockquote>
+
+                </article>
+
+                <article class="review-card reveal">
+
+                    <div class="review-card-top">
+                        <span>CB</span>
+
+                        <div>
+                            <strong>Carole B.</strong>
+                            <small>Cliente du restaurant</small>
+                        </div>
+
+                        <i class="fa-solid fa-quote-right"></i>
+                    </div>
+
+                    <div class="stars">★★★★★</div>
+
+                    <blockquote>
+                        « Très bon restaurant, très bon rapport qualité-prix
+                        et une équipe d’une très grande gentillesse. »
+                    </blockquote>
+
+                </article>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RÉSERVATION -->
+
+    <section class="reservation-section" id="reservation">
+
+        <div class="reservation-background">
+            <img
+                src="images/salle2.jpg"
+                alt=""
+            >
+        </div>
+
+        <div class="reservation-overlay"></div>
+
+        <div class="reservation-container">
+
+            <div class="reservation-copy reveal">
+
+                <p class="section-label light">
+                    <span>07</span>
+                    RÉSERVATION
+                </p>
+
+                <h2>
+                    Votre table vous attend
+                    <em>chez Mamma Mia.</em>
+                </h2>
+
+                <p>
+                    Envoyez votre demande de réservation.
+                    Le restaurant pourra ensuite vous confirmer
+                    la disponibilité.
+                </p>
+
+                <div class="reservation-contact">
+
+                    <a href="tel:+33489786576">
+                        <i class="fa-solid fa-phone"></i>
+
+                        <span>
+                            <small>Réserver par téléphone</small>
+                            <strong>04 89 78 65 76</strong>
+                        </span>
+                    </a>
+
+                    <a
+                        href="https://www.google.com/maps/search/?api=1&query=123+rue+Amiral+Baux+83700+Saint-Raphaël"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <span>
+                            <small>Nous trouver</small>
+                            <strong>123 rue Amiral Baux</strong>
+                        </span>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <form class="reservation-form reveal">
+
+                <div class="form-heading">
+                    <span>DEMANDE DE RÉSERVATION</span>
+                    <h3>Réservez votre table</h3>
+                </div>
+
+                <div class="form-grid">
+
+                    <label>
+                        <span>Nom complet</span>
+
+                        <input
+                            type="text"
+                            name="name"
+                            placeholder="Votre nom"
+                            required
+                        >
+                    </label>
+
+                    <label>
+                        <span>Téléphone</span>
+
+                        <input
+                            type="tel"
+                            name="phone"
+                            placeholder="06 00 00 00 00"
+                            required
+                        >
+                    </label>
+
+                    <label>
+                        <span>Date</span>
+
+                        <input
+                            type="date"
+                            name="date"
+                            required
+                        >
+                    </label>
+
+                    <label>
+                        <span>Heure</span>
+
+                        <select name="time" required>
+                            <option value="">Choisir</option>
+                            <option>12:00</option>
+                            <option>12:30</option>
+                            <option>13:00</option>
+                            <option>13:30</option>
+                            <option>19:00</option>
+                            <option>19:30</option>
+                            <option>20:00</option>
+                            <option>20:30</option>
+                            <option>21:00</option>
+                            <option>21:30</option>
+                        </select>
+                    </label>
+
+                    <label class="form-full">
+                        <span>Nombre de personnes</span>
+
+                        <select name="guests" required>
+                            <option value="">Sélectionner</option>
+                            <option>1 personne</option>
+                            <option>2 personnes</option>
+                            <option>3 personnes</option>
+                            <option>4 personnes</option>
+                            <option>5 personnes</option>
+                            <option>6 personnes</option>
+                            <option>7 personnes</option>
+                            <option>8 personnes</option>
+                            <option>Plus de 8 personnes</option>
+                        </select>
+                    </label>
+
+                    <label class="form-full">
+                        <span>Message facultatif</span>
+
+                        <textarea
+                            name="message"
+                            placeholder="Allergies, occasion particulière, demande spéciale..."
+                        ></textarea>
+                    </label>
+
+                </div>
+
+                <button type="submit" class="form-submit">
+                    Envoyer la demande
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+
+                <p class="form-disclaimer">
+                    Cette démonstration ne transmet pas encore réellement
+                    la réservation au restaurant.
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section class="contact-section section-space" id="contact">
+
+        <div class="contact-card contact-main reveal">
+
+            <p class="section-label">
+                <span>08</span>
+                NOUS TROUVER
+            </p>
+
+            <h2>
+                À bientôt
+                <em>chez Mamma Mia.</em>
+            </h2>
+
+            <div class="contact-information">
+
+                <article>
+                    <i class="fa-solid fa-location-dot"></i>
+
+                    <div>
+                        <span>Adresse</span>
+
+                        <strong>
+                            123 rue Amiral Baux<br>
+                            83700 Saint-Raphaël
+                        </strong>
+                    </div>
+                </article>
+
+                <article>
+                    <i class="fa-solid fa-phone"></i>
+
+                    <div>
+                        <span>Téléphone</span>
+
+                        <a href="tel:+33489786576">
+                            04 89 78 65 76
+                        </a>
+                    </div>
+                </article>
+
+                <article>
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <div>
+                        <span>E-mail</span>
+
+                        <a href="mailto:contacts.mammamia@gmail.com">
+                            contacts.mammamia@gmail.com
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <a
+                href="https://www.google.com/maps/search/?api=1&query=123+rue+Amiral+Baux+83700+Saint-Raphaël"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="button button-dark"
+            >
+                Ouvrir dans Google Maps
+                <i class="fa-solid fa-location-arrow"></i>
+            </a>
+
+        </div>
+
+        <div class="contact-card contact-hours reveal">
+
+            <span class="contact-number">MM / 01</span>
+
+            <h3>Horaires</h3>
+
+            <p class="hours-notice">
+                Les horaires pouvant évoluer, pensez à vérifier
+                ou à appeler le restaurant avant votre venue.
+            </p>
+
+            <div class="hours-list">
+
+                <div>
+                    <span>Lundi</span>
+                    <strong>Nous contacter</strong>
+                </div>
+
+                <div>
+                    <span>Mardi</span>
+                    <strong>Nous contacter</strong>
+                </div>
+
+                <div>
+                    <span>Mercredi</span>
+                    <strong>Nous contacter</strong>
+                </div>
+
+                <div>
+                    <span>Jeudi</span>
+                    <strong>Nous contacter</strong>
+                </div>
+
+                <div>
+                    <span>Vendredi</span>
+                    <strong>Nous contacter</strong>
+                </div>
+
+                <div>
+                    <span>Samedi</span>
+                    <strong>Nous contacter</strong>
+                </div>
+
+                <div>
+                    <span>Dimanche</span>
+                    <strong>Nous contacter</strong>
+                </div>
+
+            </div>
+
+            <a href="tel:+33489786576" class="hours-call">
+                Vérifier les horaires
+                <i class="fa-solid fa-phone"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer class="site-footer">
+
+    <div class="footer-top">
+
+        <div class="footer-brand">
+
+            <a href="#accueil" class="logo footer-logo">
+                <span class="logo-small">RISTORANTE</span>
+
+                <span class="logo-name">
+                    Mamma <em>Mia</em>
+                </span>
+
+                <span class="logo-location">SAINT-RAPHAËL</span>
+            </a>
+
+            <p>
+                Cuisine italienne traditionnelle et faite maison
+                au cœur de Saint-Raphaël.
+            </p>
+
+            <div class="social-links">
+
+                <a href="#" aria-label="Instagram">
+                    <i class="fa-brands fa-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="Facebook">
+                    <i class="fa-brands fa-facebook-f"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-column">
+            <h3>Navigation</h3>
+            <a href="#histoire">Notre histoire</a>
+            <a href="#carte">La carte</a>
+            <a href="#restaurant">Le restaurant</a>
+            <a href="#avis">Avis</a>
+        </div>
+
+        <div class="footer-column">
+            <h3>Services</h3>
+            <a href="#reservation">Réserver</a>
+            <a href="#contact">Nous trouver</a>
+            <a href="tel:+33489786576">Commander</a>
+            <a href="#contact">Événements privés</a>
+        </div>
+
+        <div class="footer-column footer-address">
+            <h3>Mamma Mia</h3>
+
+            <p>
+                123 rue Amiral Baux<br>
+                83700 Saint-Raphaël
+            </p>
+
+            <a href="tel:+33489786576">
+                04 89 78 65 76
+            </a>
+
+            <a href="mailto:contacts.mammamia@gmail.com">
+                contacts.mammamia@gmail.com
+            </a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Mamma Mia Ristorante — Maquette de démonstration.
+        </p>
+
+        <div>
+            <a href="#">Mentions légales</a>
+            <a href="#">Confidentialité</a>
+
+            <span>
+                <i></i>
+                Saint-Raphaël
+            </span>
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- Galerie plein écran -->
+
+<div class="lightbox" id="lightbox">
+
+    <button
+        class="lightbox-close"
+        aria-label="Fermer la galerie"
+    >
+        <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <button
+        class="lightbox-control lightbox-prev"
+        aria-label="Photo précédente"
+    >
+        <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <figure>
+        <img src="" alt="" id="lightboxImage">
+        <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+
+    <button
+        class="lightbox-control lightbox-next"
+        aria-label="Photo suivante"
+    >
+        <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+</div>
+
+
+<button id="backToTop" aria-label="Retour en haut">
+    <i class="fa-solid fa-arrow-up"></i>
+</button>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
